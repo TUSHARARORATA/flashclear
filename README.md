@@ -6,11 +6,13 @@
 
 Top 3 finalist out of 800+ participants · Bluehost AI Builder Vibeathon, Bengaluru (24 Nov 2026) · one HTML file, no server
 
-[**Live app**](https://app-04e6b.4f7c0.app.bluehost.ai/) · [**On stage at the Bluehost AI Builder Tour (6:56:14)**](https://youtu.be/M7CFTGhLwV4?t=24974)
+[**Live app**](https://app-04e6b.4f7c0.app.bluehost.ai/) · [**Demo video**](https://youtu.be/AxWnMMHcxQs) · [**On stage at the Bluehost AI Builder Tour (6:56:14)**](https://youtu.be/M7CFTGhLwV4?t=24974)
+
+<a href="https://youtu.be/AxWnMMHcxQs"><img src="docs/img/video-poster.png" alt="Watch the FlashClear demo video on YouTube (2 minutes 39 seconds)" width="720"></a>
+
+<sub>▶ Click the picture to watch the demo on YouTube.</sub>
 
 </div>
-
-![FlashClear home page](docs/img/home.jpg)
 
 ## Contents
 
@@ -53,6 +55,8 @@ Small shops have cash trapped in stock that is not selling, such as winter jacke
 4. Open **Owner Dashboard** to see the order and the cash recovered.
 
 Or run it locally: download `index.html` and open it in Chrome, Safari or Edge. Nothing to install.
+
+`index.html` is the page that was pasted into the Bluehost AI Builder on the day. The live link runs the version that the builder generated and hosts from it: the same screens and features, served by Bluehost.
 
 ## How it works
 
@@ -97,7 +101,6 @@ Result: **₹97,800** of cash trapped on shelves, **₹73,020** projected recove
 
 - Built on-site in one day at the Bluehost Small Business AI Builder Tour, Bengaluru, and published with the Bluehost AI Builder.
 - Code written with AI assistance (Cursor).
-- Demo video voice: Kokoro text-to-speech (open-weights).
 
 ## License
 
