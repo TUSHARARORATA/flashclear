@@ -1,0 +1,1307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FlashClear — Turn Dead Stock into Cash in 24 Hours</title>
+<meta name="description" content="FlashClear helps small shops price unsold inventory safely, generate WhatsApp promos, and launch a 24-hour clearance store.">
+</head>
+<body style="margin:0">
+<!-- FLASHCLEAR START -->
+<div id="fc-app">
+
+  <header class="fc-nav">
+    <div class="fc-wrap fc-nav-inner">
+      <a class="fc-logo" href="#/home"><span class="fc-logo-mark">⚡</span>FlashClear</a>
+      <nav class="fc-links" aria-label="Main">
+        <a href="#/home" data-view="home">Home</a>
+        <a href="#/tool" data-view="tool">Rescue Tool</a>
+        <a href="#/store" data-view="store">Flash Store</a>
+        <a href="#/dashboard" data-view="dashboard">Owner Dashboard</a>
+      </nav>
+      <a class="fc-btn fc-btn-primary fc-btn-sm" href="#/tool">Start a sale</a>
+    </div>
+  </header>
+
+  <!-- HOME -->
+  <section class="fc-view" data-view="home">
+    <div class="fc-hero">
+      <div class="fc-wrap fc-hero-grid">
+        <div>
+          <span class="fc-pill">For boutiques, electronics &amp; footwear shops</span>
+          <h1>Turn dead stock into <span class="fc-grad">cash in 24 hours.</span></h1>
+          <p class="fc-lead">FlashClear prices your unsold inventory safely, writes WhatsApp &amp; Instagram promos, and launches a 24-hour clearance store in under 2 minutes. No agency. No developer.</p>
+          <div class="fc-cta-row">
+            <a class="fc-btn fc-btn-primary fc-btn-lg" href="#/tool">Rescue my stock →</a>
+            <a class="fc-btn fc-btn-ghost fc-btn-lg" href="#/store">View live store</a>
+          </div>
+          <ul class="fc-trust">
+            <li>✓ Never prices below your cost</li>
+            <li>✓ WhatsApp-ready promos</li>
+            <li>✓ Orders dashboard included</li>
+          </ul>
+        </div>
+        <div class="fc-hero-card" id="fc-hero-card"></div>
+      </div>
+    </div>
+
+    <div class="fc-wrap fc-section">
+      <div class="fc-section-head">
+        <h2>From dusty shelf to paid order in 4 steps</h2>
+        <p class="fc-muted">Built for 1–50 person shops that have cash stuck in unsold stock.</p>
+      </div>
+      <div class="fc-steps">
+        <div class="fc-step"><span class="fc-step-icon">📦</span><h3>1. Enter stuck stock</h3><p>Item name, MRP, cost price, units left and how long it has been sitting.</p></div>
+        <div class="fc-step"><span class="fc-step-icon">🛡️</span><h3>2. Get safe flash prices</h3><p>Margin Guard lowers the discount automatically so you never sell below your profit floor.</p></div>
+        <div class="fc-step"><span class="fc-step-icon">📣</span><h3>3. Blast your promos</h3><p>WhatsApp, Instagram and SMS copy written for you. Copy or share with one tap.</p></div>
+        <div class="fc-step"><span class="fc-step-icon">🛒</span><h3>4. Sell in 24 hours</h3><p>A live store with countdown, cart, checkout and an owner dashboard to track cash recovered.</p></div>
+      </div>
+    </div>
+
+    <div class="fc-wrap fc-section">
+      <div class="fc-section-head">
+        <h2>Simple plans for small shops</h2>
+        <p class="fc-muted">Start free. Upgrade when your first sale pays for it.</p>
+      </div>
+      <div class="fc-plans">
+        <div class="fc-plan">
+          <h3>Starter</h3>
+          <p class="fc-plan-price">Free</p>
+          <ul><li>1 flash sale per month</li><li>Up to 3 items</li><li>WhatsApp promo copy</li></ul>
+          <a class="fc-btn fc-btn-outline fc-btn-block" href="#/tool">Start free</a>
+        </div>
+        <div class="fc-plan fc-plan-featured">
+          <span class="fc-plan-tag">Most popular</span>
+          <h3>Pro</h3>
+          <p class="fc-plan-price">₹499<small>/month</small></p>
+          <ul><li>Unlimited flash sales</li><li>Up to 50 items per sale</li><li>Store, checkout &amp; orders dashboard</li><li>CSV export of orders</li></ul>
+          <a class="fc-btn fc-btn-primary fc-btn-block" href="#/tool">Choose Pro</a>
+        </div>
+        <div class="fc-plan">
+          <h3>Business</h3>
+          <p class="fc-plan-price">₹1,499<small>/month</small></p>
+          <ul><li>Multiple outlets</li><li>Staff logins</li><li>Priority WhatsApp support</li></ul>
+          <a class="fc-btn fc-btn-outline fc-btn-block" href="#/tool">Talk to us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESCUE TOOL -->
+  <section class="fc-view" data-view="tool" hidden>
+    <div class="fc-wrap">
+      <div class="fc-page-head">
+        <div>
+          <h2>Dead-Stock Rescue Tool</h2>
+          <p class="fc-muted">Enter your unsold items. Prices, cash recovery and promos update instantly.</p>
+        </div>
+        <div class="fc-head-actions">
+          <button type="button" class="fc-btn fc-btn-outline" data-act="sample">Load sample data</button>
+          <button type="button" class="fc-btn fc-btn-outline" data-act="clear">Clear all</button>
+        </div>
+      </div>
+
+      <div class="fc-tool-grid">
+        <div class="fc-card">
+          <h3 class="fc-card-title">Shop details</h3>
+          <div class="fc-shop-grid">
+            <label class="fc-field"><span>Shop name</span><input type="text" maxlength="40" data-shop="name" id="fc-shop-name"></label>
+            <label class="fc-field"><span>Area, City</span><input type="text" maxlength="60" data-shop="area" id="fc-shop-area"></label>
+            <label class="fc-field"><span>Shop WhatsApp (optional)</span><input type="tel" maxlength="10" inputmode="numeric" placeholder="10-digit number" data-shop="whatsapp" id="fc-shop-wa"></label>
+          </div>
+
+          <h3 class="fc-card-title">Sale settings</h3>
+          <div class="fc-settings">
+            <label class="fc-field"><span>Starting discount</span>
+              <select data-set="startDiscount" id="fc-set-startDiscount">
+                <option value="20">20%</option><option value="30">30%</option><option value="40">40%</option><option value="50">50%</option><option value="60">60%</option>
+              </select></label>
+            <label class="fc-field"><span>Min. profit margin</span>
+              <select data-set="minMargin" id="fc-set-minMargin">
+                <option value="0">0% (break-even)</option><option value="5">5%</option><option value="10">10%</option><option value="15">15%</option><option value="20">20%</option>
+              </select></label>
+            <label class="fc-field"><span>Expected sell-through</span>
+              <select data-set="sellThrough" id="fc-set-sellThrough">
+                <option value="40">40%</option><option value="50">50%</option><option value="60">60%</option><option value="70">70%</option><option value="80">80%</option>
+              </select></label>
+            <label class="fc-field"><span>Sale duration</span>
+              <select data-set="hours" id="fc-set-hours">
+                <option value="12">12 hours</option><option value="24">24 hours</option><option value="48">48 hours</option>
+              </select></label>
+          </div>
+
+          <div class="fc-items-head">
+            <h3 class="fc-card-title">Dead-stock items</h3>
+            <span class="fc-muted fc-small" id="fc-item-count"></span>
+          </div>
+          <div id="fc-items"></div>
+          <button type="button" class="fc-btn fc-btn-outline fc-btn-block" data-act="add-item" id="fc-add-item">+ Add another item</button>
+        </div>
+
+        <div class="fc-side">
+          <div class="fc-kpis">
+            <div class="fc-kpi fc-kpi-neg"><small>Cash trapped on shelves</small><b id="fc-k-trapped">₹0</b><span id="fc-k-trapped-sub"></span></div>
+            <div class="fc-kpi fc-kpi-pos"><small>Projected recovery</small><b id="fc-k-rec">₹0</b><span id="fc-k-rec-sub"></span></div>
+            <div class="fc-kpi"><small>Recovery rate</small><b id="fc-k-rate">0%</b><span>of trapped cash back in hand</span></div>
+            <div class="fc-kpi"><small>Average discount</small><b id="fc-k-disc">0%</b><span>weighted by units</span></div>
+          </div>
+          <div id="fc-bundle"></div>
+          <div class="fc-card fc-launch-card">
+            <h3>Ready to sell?</h3>
+            <p class="fc-muted" id="fc-launch-hint">Launch a live clearance store with these prices.</p>
+            <button type="button" class="fc-btn fc-btn-primary fc-btn-lg fc-btn-block" data-act="launch" id="fc-launch">Launch Flash Store →</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="fc-card fc-mt">
+        <div class="fc-items-head">
+          <h3 class="fc-card-title">Flash pricing plan</h3>
+          <span class="fc-muted fc-small">🛡️ Margin Guard reduces the discount in 5% steps until the price clears your profit floor</span>
+        </div>
+        <div class="fc-table-wrap">
+          <table class="fc-table">
+            <thead><tr><th>Item</th><th class="num">Flash price</th><th class="num">Customer saves</th><th class="num">Your profit / unit</th><th class="num">Cash trapped</th><th class="num">Projected recovery</th></tr></thead>
+            <tbody id="fc-results"></tbody>
+            <tfoot id="fc-results-foot"></tfoot>
+          </table>
+        </div>
+      </div>
+
+      <div class="fc-card fc-mt fc-mb">
+        <div class="fc-items-head">
+          <h3 class="fc-card-title">Ready-to-send promos</h3>
+          <div class="fc-tabs" role="tablist">
+            <button type="button" class="fc-tab" data-act="tab" data-tab="wa" role="tab">WhatsApp</button>
+            <button type="button" class="fc-tab" data-act="tab" data-tab="ig" role="tab">Instagram</button>
+            <button type="button" class="fc-tab" data-act="tab" data-tab="sms" role="tab">SMS</button>
+          </div>
+        </div>
+        <textarea class="fc-promo" id="fc-promo-text" readonly aria-label="Promo message"></textarea>
+        <div class="fc-promo-actions">
+          <span class="fc-muted fc-small" id="fc-promo-count"></span>
+          <div class="fc-head-actions">
+            <button type="button" class="fc-btn fc-btn-outline" data-act="copy">📋 Copy text</button>
+            <button type="button" class="fc-btn fc-btn-wa" data-act="share">Share on WhatsApp</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLASH STORE -->
+  <section class="fc-view" data-view="store" hidden>
+    <div class="fc-wrap fc-mb" id="fc-store"></div>
+  </section>
+
+  <!-- DASHBOARD -->
+  <section class="fc-view" data-view="dashboard" hidden>
+    <div class="fc-wrap fc-mb" id="fc-dash"></div>
+  </section>
+
+  <footer class="fc-footer">
+    <div class="fc-wrap fc-footer-inner">
+      <span><b>⚡ FlashClear</b> · Dead stock to cash, fast.</span>
+      <span class="fc-muted">Demo site with dummy data. Your data stays in this browser.</span>
+    </div>
+  </footer>
+
+  <div class="fc-modal" id="fc-modal" hidden>
+    <div class="fc-modal-backdrop" data-act="close-modal"></div>
+    <div class="fc-modal-dialog" role="dialog" aria-modal="true">
+      <button type="button" class="fc-icon-btn fc-modal-close" data-act="close-modal" aria-label="Close">✕</button>
+      <div id="fc-modal-body"></div>
+    </div>
+  </div>
+  <div class="fc-toasts" id="fc-toasts" aria-live="polite"></div>
+</div>
+
+<style>
+#fc-app{--o:#ff6a00;--o2:#ff9a3c;--ink:#14141f;--muted:#64647a;--line:#e8e8f0;--bg:#f6f6fa;--card:#fff;--dark:#0e0e16;--green:#0f9f5f;--red:#e5484d;--wa:#25d366;
+  font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;min-height:100vh;text-align:left}
+#fc-app *,#fc-app *::before,#fc-app *::after{box-sizing:border-box}
+#fc-app [hidden]{display:none!important}
+#fc-app h1,#fc-app h2,#fc-app h3,#fc-app p,#fc-app ul{margin:0;padding:0}
+#fc-app ul{list-style:none}
+#fc-app a{color:inherit;text-decoration:none}
+#fc-app button,#fc-app input,#fc-app select,#fc-app textarea{font:inherit;color:inherit;margin:0}
+#fc-app .fc-wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+#fc-app .fc-muted{color:var(--muted)}
+#fc-app .fc-small{font-size:13px}
+#fc-app .fc-mt{margin-top:24px}
+#fc-app .fc-mb{margin-bottom:48px}
+#fc-app .fc-pos{color:var(--green)}
+#fc-app .fc-neg{color:var(--red)}
+
+/* Nav */
+#fc-app .fc-nav{position:sticky;top:0;z-index:50;background:rgba(14,14,22,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.06)}
+#fc-app .fc-nav-inner{display:flex;align-items:center;gap:32px;height:68px}
+#fc-app .fc-logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:#fff;letter-spacing:-.02em}
+#fc-app .fc-logo-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--o),var(--o2));font-size:18px}
+#fc-app .fc-links{display:flex;gap:6px;flex:1}
+#fc-app .fc-links a{color:rgba(255,255,255,.7);font-weight:600;font-size:15px;padding:8px 14px;border-radius:10px;transition:all .15s}
+#fc-app .fc-links a:hover{color:#fff;background:rgba(255,255,255,.06)}
+#fc-app .fc-links a.active{color:#fff;background:rgba(255,106,0,.18)}
+
+/* Buttons */
+#fc-app .fc-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:12px 20px;font-weight:700;font-size:16px;cursor:pointer;line-height:1.2;transition:transform .12s,box-shadow .12s,background .12s,opacity .12s;white-space:nowrap;text-decoration:none}
+#fc-app .fc-btn:hover:not(:disabled){transform:translateY(-1px)}
+#fc-app .fc-btn:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
+#fc-app .fc-btn-primary{background:linear-gradient(135deg,var(--o),var(--o2));color:#fff;box-shadow:0 8px 24px rgba(255,106,0,.32)}
+#fc-app .fc-btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.22)}
+#fc-app .fc-btn-outline{background:#fff;color:var(--ink);border:1px solid var(--line)}
+#fc-app .fc-btn-outline:hover:not(:disabled){border-color:#cfcfdc}
+#fc-app .fc-btn-wa{background:var(--wa);color:#fff}
+#fc-app .fc-btn-sm{padding:9px 16px;font-size:14px}
+#fc-app .fc-btn-lg{padding:16px 26px;font-size:17px}
+#fc-app .fc-btn-block{width:100%}
+#fc-app .fc-icon-btn{display:grid;place-items:center;width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--muted);font-size:15px}
+#fc-app .fc-icon-btn:hover{color:var(--red);border-color:#f3c4c5}
+
+/* Pills & chips */
+#fc-app .fc-pill{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:999px;background:rgba(255,106,0,.14);color:var(--o2);font-weight:700;font-size:13px}
+#fc-app .fc-pill-live{background:rgba(15,159,95,.14);color:#2fd08a}
+#fc-app .fc-chip{display:inline-flex;align-items:center;gap:4px;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:700;vertical-align:middle}
+#fc-app .fc-chip-critical{background:#fdecec;color:#c62a2f}
+#fc-app .fc-chip-high{background:#fff1e6;color:#c2560a}
+#fc-app .fc-chip-watch{background:#eef0ff;color:#4b52c4}
+#fc-app .fc-chip-guard{background:#e7f8ef;color:#0b7d4a}
+#fc-app .fc-chip-warn{background:#fff6db;color:#946200}
+
+/* Hero */
+#fc-app .fc-hero{background:radial-gradient(900px 500px at 85% 10%,rgba(255,106,0,.28),transparent 60%),radial-gradient(700px 400px at 0% 100%,rgba(255,154,60,.12),transparent 60%),var(--dark);color:#fff;padding:88px 0 96px}
+#fc-app .fc-hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+#fc-app .fc-hero h1{font-size:56px;line-height:1.06;letter-spacing:-.035em;margin:20px 0;font-weight:800}
+#fc-app .fc-grad{background:linear-gradient(135deg,var(--o),#ffc27a);-webkit-background-clip:text;background-clip:text;color:transparent}
+#fc-app .fc-lead{font-size:19px;color:rgba(255,255,255,.72);max-width:560px}
+#fc-app .fc-cta-row{display:flex;gap:14px;margin:32px 0 28px;flex-wrap:wrap}
+#fc-app .fc-trust{display:flex;gap:22px;flex-wrap:wrap;color:rgba(255,255,255,.65);font-size:15px;font-weight:600}
+#fc-app .fc-hero-card{background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:28px;box-shadow:0 30px 80px rgba(0,0,0,.4)}
+#fc-app .fc-hc-head{display:flex;justify-content:space-between;align-items:center;font-weight:700;margin-bottom:22px}
+#fc-app .fc-hc-metrics{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;background:rgba(0,0,0,.25);border-radius:16px;padding:18px;margin-bottom:18px}
+#fc-app .fc-hc-metrics small{display:block;color:rgba(255,255,255,.6);font-size:13px;margin-bottom:4px}
+#fc-app .fc-hc-metrics b{font-size:28px;letter-spacing:-.02em}
+#fc-app .fc-hc-metrics .fc-neg{color:#ff8a8d}
+#fc-app .fc-hc-metrics .fc-pos{color:#3ee09a}
+#fc-app .fc-hc-arrow{font-size:22px;color:var(--o2)}
+#fc-app .fc-hc-row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:15px}
+#fc-app .fc-hc-row s{color:rgba(255,255,255,.45);margin-right:6px}
+#fc-app .fc-hc-row b{color:var(--o2)}
+#fc-app .fc-hc-foot{margin-top:16px;font-size:14px;color:rgba(255,255,255,.65)}
+
+/* Sections */
+#fc-app .fc-section{padding:72px 32px 0}
+#fc-app .fc-section:last-child{padding-bottom:72px}
+#fc-app .fc-section-head{text-align:center;margin-bottom:36px}
+#fc-app .fc-section-head h2{font-size:36px;letter-spacing:-.03em;margin-bottom:8px}
+#fc-app .fc-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+#fc-app .fc-step{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px}
+#fc-app .fc-step-icon{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:#fff1e6;font-size:26px;margin-bottom:16px}
+#fc-app .fc-step h3{font-size:18px;margin-bottom:8px}
+#fc-app .fc-step p{color:var(--muted);font-size:15px}
+#fc-app .fc-plans{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1040px;margin:0 auto}
+#fc-app .fc-plan{position:relative;background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px;display:flex;flex-direction:column;gap:16px}
+#fc-app .fc-plan h3{font-size:18px}
+#fc-app .fc-plan-price{font-size:40px;font-weight:800;letter-spacing:-.03em}
+#fc-app .fc-plan-price small{font-size:16px;color:var(--muted);font-weight:600}
+#fc-app .fc-plan ul{display:flex;flex-direction:column;gap:10px;flex:1;color:#3b3b4f}
+#fc-app .fc-plan li::before{content:"✓ ";color:var(--green);font-weight:800}
+#fc-app .fc-plan-featured{border:2px solid var(--o);box-shadow:0 20px 50px rgba(255,106,0,.15)}
+#fc-app .fc-plan-tag{position:absolute;top:-13px;left:30px;background:var(--o);color:#fff;font-size:12px;font-weight:800;padding:4px 12px;border-radius:999px}
+
+/* Page */
+#fc-app .fc-page-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;padding:40px 0 24px}
+#fc-app .fc-page-head h2{font-size:34px;letter-spacing:-.03em;margin-bottom:4px}
+#fc-app .fc-head-actions{display:flex;gap:10px;flex-wrap:wrap}
+#fc-app .fc-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:0 1px 2px rgba(16,16,30,.04),0 12px 32px rgba(16,16,30,.05)}
+#fc-app .fc-card-title{font-size:18px;margin:0 0 14px}
+#fc-app .fc-card-title:not(:first-child){margin-top:26px}
+#fc-app .fc-tool-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px;align-items:start}
+#fc-app .fc-side{display:flex;flex-direction:column;gap:20px;position:sticky;top:88px}
+#fc-app .fc-shop-grid{display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:12px}
+#fc-app .fc-settings{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+#fc-app .fc-items-head{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:26px;margin-bottom:14px;flex-wrap:wrap}
+#fc-app .fc-card > .fc-items-head:first-child{margin-top:0}
+#fc-app .fc-items-head .fc-card-title{margin:0}
+
+/* Form fields */
+#fc-app .fc-field{display:block;min-width:0}
+#fc-app .fc-field > span{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-bottom:6px;text-transform:uppercase;letter-spacing:.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#fc-app .fc-field input,#fc-app .fc-field select,#fc-app .fc-field textarea{width:100%;height:46px;border:1px solid var(--line);border-radius:10px;padding:0 12px;background:#fbfbfd;font-size:16px;outline:none;transition:border .12s,box-shadow .12s;box-shadow:none}
+#fc-app .fc-field textarea{height:auto;padding:10px 12px;resize:vertical}
+#fc-app .fc-field input[type=radio]{width:18px;height:18px;padding:0;flex:none;margin:0;accent-color:var(--o);box-shadow:none}
+#fc-app .fc-field input:focus,#fc-app .fc-field select:focus,#fc-app .fc-field textarea:focus{border-color:var(--o);box-shadow:0 0 0 4px rgba(255,106,0,.14);background:#fff}
+#fc-app .fc-item{padding:14px;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;background:#fff}
+#fc-app .fc-item-grid{display:grid;grid-template-columns:2.3fr 1fr 1fr .9fr .9fr 44px;gap:10px;align-items:end}
+#fc-app .fc-item.has-err{border-color:#f3c4c5;background:#fffafa}
+#fc-app .fc-item.has-err input{border-color:#f3c4c5}
+#fc-app .fc-row-err{color:var(--red);font-size:14px;font-weight:600;margin-top:8px}
+#fc-app .fc-row-err:empty{display:none}
+
+/* KPIs */
+#fc-app .fc-kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+#fc-app .fc-kpi{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
+#fc-app .fc-kpi small{display:block;font-size:13px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+#fc-app .fc-kpi b{display:block;font-size:30px;letter-spacing:-.03em;margin:6px 0 2px}
+#fc-app .fc-kpi span{font-size:13px;color:var(--muted)}
+#fc-app .fc-kpi-neg b{color:var(--red)}
+#fc-app .fc-kpi-pos{background:linear-gradient(180deg,#f0fbf5,#fff);border-color:#c9efd9}
+#fc-app .fc-kpi-pos b{color:var(--green)}
+#fc-app .fc-kpi-bar{height:8px;border-radius:99px;background:#eee;overflow:hidden;margin-top:10px}
+#fc-app .fc-kpi-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--o),var(--o2));border-radius:99px;transition:width .4s}
+
+/* Bundle */
+#fc-app .fc-bundle{background:linear-gradient(135deg,#1a1a26,#2a1d14);color:#fff;border-radius:20px;padding:24px;position:relative;overflow:hidden}
+#fc-app .fc-bundle::after{content:"🎁";position:absolute;right:-8px;bottom:-18px;font-size:96px;opacity:.15}
+#fc-app .fc-bundle small{color:var(--o2);font-weight:800;letter-spacing:.06em;font-size:12px}
+#fc-app .fc-bundle h4{font-size:17px;margin:8px 0 12px;line-height:1.35}
+#fc-app .fc-bundle-price{display:flex;align-items:baseline;gap:10px}
+#fc-app .fc-bundle-price b{font-size:30px}
+#fc-app .fc-bundle-price s{color:rgba(255,255,255,.45)}
+#fc-app .fc-bundle p{color:rgba(255,255,255,.65);font-size:14px;margin-top:8px}
+#fc-app .fc-launch-card h3{font-size:20px;margin-bottom:4px}
+#fc-app .fc-launch-card p{margin-bottom:16px}
+
+/* Table */
+#fc-app .fc-table-wrap{overflow-x:auto}
+#fc-app .fc-table{width:100%;border-collapse:collapse;font-size:15px;border:0;margin:0}
+#fc-app .fc-table th{text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);padding:10px 12px;border:0;border-bottom:1px solid var(--line);background:none;font-weight:700;white-space:nowrap}
+#fc-app .fc-table td{padding:14px 12px;border:0;border-bottom:1px solid var(--line);vertical-align:middle;background:none}
+#fc-app .fc-table tfoot td{font-weight:800;border-bottom:0;font-size:16px}
+#fc-app .fc-table .num{text-align:right;white-space:nowrap}
+#fc-app .fc-cell-item{display:flex;gap:12px;align-items:center}
+#fc-app .fc-emoji{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:#fff1e6;font-size:22px;flex:none}
+#fc-app .fc-cell-sub{font-size:13px;color:var(--muted);margin-top:2px}
+#fc-app .fc-mrp{color:#a0a0b2;margin-right:8px;font-size:14px}
+#fc-app .fc-empty-row{text-align:center;color:var(--muted);padding:32px!important}
+
+/* Promo */
+#fc-app .fc-tabs{display:inline-flex;background:#f1f1f6;border-radius:12px;padding:4px;gap:4px}
+#fc-app .fc-tab{border:0;background:none;padding:8px 16px;border-radius:9px;font-weight:700;font-size:14px;cursor:pointer;color:var(--muted)}
+#fc-app .fc-tab.active{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+#fc-app .fc-promo{width:100%;min-height:250px;border:1px solid var(--line);border-radius:14px;padding:18px;background:#f7fbf8;font-size:16px;line-height:1.6;resize:vertical;outline:none;white-space:pre-wrap}
+#fc-app .fc-promo-actions{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:14px;flex-wrap:wrap}
+
+/* Store */
+#fc-app .fc-store-banner{display:flex;justify-content:space-between;align-items:center;gap:24px;background:radial-gradient(600px 300px at 90% 0%,rgba(255,106,0,.35),transparent 60%),var(--dark);color:#fff;border-radius:24px;padding:32px 36px;margin:32px 0 24px}
+#fc-app .fc-store-banner h2{font-size:36px;letter-spacing:-.03em;margin:12px 0 4px}
+#fc-app .fc-store-banner p{color:rgba(255,255,255,.7)}
+#fc-app .fc-countdown{text-align:center}
+#fc-app .fc-cd-label{display:block;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:rgba(255,255,255,.65);margin-bottom:10px}
+#fc-app .fc-cd-digits{display:flex;align-items:flex-start;gap:8px}
+#fc-app .fc-cd-digits > span{display:flex;flex-direction:column;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:10px 14px;min-width:76px}
+#fc-app .fc-cd-digits b{font-size:36px;font-variant-numeric:tabular-nums;line-height:1.1}
+#fc-app .fc-cd-digits small{font-size:11px;color:rgba(255,255,255,.55);text-transform:uppercase;letter-spacing:.08em}
+#fc-app .fc-cd-digits i{font-style:normal;font-size:30px;padding-top:10px;color:var(--o2)}
+#fc-app .fc-alert{background:#fff6db;border:1px solid #f5dd94;color:#7a5200;border-radius:14px;padding:14px 18px;font-weight:600;margin-bottom:20px}
+#fc-app .fc-store-grid{display:grid;grid-template-columns:minmax(0,1fr) 370px;gap:24px;align-items:start}
+#fc-app .fc-products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+#fc-app .fc-product{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+#fc-app .fc-product:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(16,16,30,.08)}
+#fc-app .fc-product-img{position:relative;height:150px;display:grid;place-items:center;font-size:64px}
+#fc-app .fc-ribbon{position:absolute;top:12px;left:12px;background:var(--red);color:#fff;font-style:normal;font-weight:800;font-size:13px;padding:4px 10px;border-radius:8px}
+#fc-app .fc-ribbon-combo{background:var(--ink)}
+#fc-app .fc-product-body{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1}
+#fc-app .fc-product-body h3{font-size:16px;line-height:1.35;min-height:43px}
+#fc-app .fc-price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+#fc-app .fc-price strong{font-size:24px;letter-spacing:-.02em}
+#fc-app .fc-price s{color:#a0a0b2;font-size:15px}
+#fc-app .fc-price em{font-style:normal;color:var(--green);font-weight:700;font-size:13px}
+#fc-app .fc-stock{font-size:13px;color:var(--muted);font-weight:600}
+#fc-app .fc-stock-top{display:flex;justify-content:space-between;margin-bottom:6px}
+#fc-app .fc-stock-hot{color:#c62a2f}
+#fc-app .fc-bar{height:7px;border-radius:99px;background:#f0f0f5;overflow:hidden}
+#fc-app .fc-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--o),var(--o2));border-radius:99px}
+#fc-app .fc-product .fc-btn{margin-top:auto}
+#fc-app .fc-cart{position:sticky;top:88px;padding:24px}
+#fc-app .fc-cart h3{font-size:20px;margin-bottom:16px;display:flex;justify-content:space-between;align-items:center}
+#fc-app .fc-cart-line{display:grid;grid-template-columns:40px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+#fc-app .fc-cart-line .fc-emoji{width:40px;height:40px;font-size:20px}
+#fc-app .fc-cart-name{font-weight:700;font-size:14px;line-height:1.3}
+#fc-app .fc-qty{display:inline-flex;align-items:center;gap:8px;margin-top:6px}
+#fc-app .fc-qty button{width:28px;height:28px;border-radius:8px;border:1px solid var(--line);background:#fff;cursor:pointer;font-weight:800;line-height:1}
+#fc-app .fc-qty button:disabled{opacity:.35;cursor:not-allowed}
+#fc-app .fc-qty span{min-width:18px;text-align:center;font-weight:700}
+#fc-app .fc-cart-total{display:flex;justify-content:space-between;padding:8px 0;font-size:15px}
+#fc-app .fc-cart-total.big{font-size:20px;font-weight:800;padding-top:12px}
+#fc-app .fc-cart-empty{text-align:center;color:var(--muted);padding:28px 0}
+#fc-app .fc-cart-empty span{display:block;font-size:40px;margin-bottom:8px}
+#fc-app .fc-cart .fc-btn{margin-top:14px}
+
+/* Empty state */
+#fc-app .fc-empty{text-align:center;padding:90px 20px}
+#fc-app .fc-empty span{font-size:56px;display:block;margin-bottom:14px}
+#fc-app .fc-empty h2{font-size:28px;margin-bottom:8px}
+#fc-app .fc-empty p{color:var(--muted);margin-bottom:24px}
+
+/* Dashboard */
+#fc-app .fc-dash-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:24px}
+#fc-app .fc-dash-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px;align-items:start}
+#fc-app .fc-status{height:36px;border:1px solid var(--line);border-radius:8px;padding:0 8px;background:#fff;font-size:14px;font-weight:600}
+
+/* Modal */
+#fc-app .fc-modal{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:20px}
+#fc-app .fc-modal-backdrop{position:absolute;inset:0;background:rgba(10,10,20,.6);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+#fc-app .fc-modal-dialog{position:relative;background:#fff;border-radius:22px;padding:32px;width:100%;max-width:540px;max-height:calc(100vh - 40px);overflow:auto;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+#fc-app .fc-modal-close{position:absolute;top:16px;right:16px;width:36px;height:36px}
+#fc-app .fc-modal h3{font-size:24px;margin-bottom:4px}
+#fc-app .fc-form{display:flex;flex-direction:column;gap:14px;margin-top:20px}
+#fc-app .fc-seg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#fc-app .fc-seg label{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:10px;padding:12px;cursor:pointer;font-weight:600;font-size:14px}
+#fc-app .fc-seg label:has(input:checked){border-color:var(--o);background:#fff7f0}
+#fc-app .fc-seg input{accent-color:var(--o)}
+#fc-app .fc-summary{background:#f7f7fb;border-radius:12px;padding:14px 16px}
+#fc-app .fc-form-err{color:var(--red);font-weight:600;font-size:14px}
+#fc-app .fc-form-err:empty{display:none}
+#fc-app .fc-success{text-align:center}
+#fc-app .fc-success-icon{display:grid;place-items:center;width:72px;height:72px;border-radius:50%;background:#e7f8ef;font-size:36px;margin:0 auto 16px}
+#fc-app .fc-success .fc-summary{text-align:left;margin:20px 0}
+#fc-app .fc-success .fc-btn{margin-top:10px}
+
+/* Toast */
+#fc-app .fc-toasts{position:fixed;right:24px;bottom:24px;z-index:1100;display:flex;flex-direction:column;gap:10px}
+#fc-app .fc-toast{background:var(--ink);color:#fff;padding:14px 18px;border-radius:12px;font-weight:600;box-shadow:0 12px 30px rgba(0,0,0,.25);animation:fcIn .2s ease-out;max-width:360px}
+#fc-app .fc-toast.err{background:var(--red)}
+@keyframes fcIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* Footer */
+#fc-app .fc-footer{border-top:1px solid var(--line);background:#fff;padding:24px 0;font-size:14px}
+#fc-app .fc-footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* Responsive */
+@media (max-width:1100px){
+  #fc-app .fc-tool-grid,#fc-app .fc-store-grid,#fc-app .fc-dash-grid,#fc-app .fc-hero-grid{grid-template-columns:1fr}
+  #fc-app .fc-side,#fc-app .fc-cart{position:static}
+  #fc-app .fc-steps{grid-template-columns:repeat(2,1fr)}
+  #fc-app .fc-dash-kpis{grid-template-columns:repeat(2,1fr)}
+  #fc-app .fc-products{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:720px){
+  #fc-app .fc-wrap{padding:0 16px}
+  #fc-app .fc-section{padding:48px 16px 0}
+  #fc-app .fc-nav-inner{gap:12px;height:auto;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+  #fc-app .fc-links{order:3;flex-basis:100%;overflow-x:auto}
+  #fc-app .fc-hero{padding:56px 0}
+  #fc-app .fc-hero h1{font-size:38px}
+  #fc-app .fc-page-head{flex-direction:column;align-items:flex-start}
+  #fc-app .fc-shop-grid,#fc-app .fc-settings,#fc-app .fc-plans,#fc-app .fc-steps,#fc-app .fc-products,#fc-app .fc-seg{grid-template-columns:1fr}
+  #fc-app .fc-item-grid{grid-template-columns:1fr 1fr}
+  #fc-app .fc-item-grid .fc-field:first-child{grid-column:1/-1}
+  #fc-app .fc-kpis,#fc-app .fc-dash-kpis{grid-template-columns:1fr}
+  #fc-app .fc-store-banner{flex-direction:column;align-items:flex-start;padding:24px}
+  #fc-app .fc-cd-digits > span{min-width:62px;padding:8px 10px}
+  #fc-app .fc-cd-digits b{font-size:28px}
+}
+</style>
+
+<script>
+(function () {
+  'use strict';
+
+  const root = document.getElementById('fc-app');
+  if (!root) return;
+
+  const $ = (s, el = root) => el.querySelector(s);
+  const $$ = (s, el = root) => Array.from(el.querySelectorAll(s));
+
+  const KEY_PLAN = 'flashclear_plan_v1';
+  const KEY_CAMP = 'flashclear_campaign_v1';
+  const VIEWS = ['home', 'tool', 'store', 'dashboard'];
+  const MAX_ITEMS = 10;
+  const DELIVERY_FEE = 49;
+  const GRADS = [
+    'linear-gradient(135deg,#ffe8d6,#ffd0a8)',
+    'linear-gradient(135deg,#dfe9ff,#c3d4ff)',
+    'linear-gradient(135deg,#dcf7ea,#b9eed4)',
+    'linear-gradient(135deg,#f3e3ff,#e2c6ff)',
+    'linear-gradient(135deg,#fff3c4,#ffe28a)',
+    'linear-gradient(135deg,#ffe0e6,#ffc2cf)'
+  ];
+
+  const inr = n => '₹' + Math.round(n).toLocaleString('en-IN');
+  const round10 = n => Math.round(n / 10) * 10;
+  const pad = n => String(n).padStart(2, '0');
+  const uid = () => Math.random().toString(36).slice(2, 10);
+  const numStr = v => (v === null || v === undefined || Number.isNaN(v)) ? '' : String(v);
+  const parseNum = v => String(v).trim() === '' ? null : Number(v);
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  function load(key) { try { return JSON.parse(localStorage.getItem(key)); } catch (e) { return null; } }
+  function persist(key, val) { try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) { /* storage unavailable */ } }
+  function drop(key) { try { localStorage.removeItem(key); } catch (e) { /* storage unavailable */ } }
+
+  function samplePlan() {
+    return {
+      shop: { name: 'Urban Threads', area: 'Indiranagar, Bengaluru', whatsapp: '' },
+      settings: { startDiscount: 40, minMargin: 10, sellThrough: 60, hours: 24 },
+      items: [
+        { id: uid(), name: 'Winter Puffer Jacket (XL)', mrp: 2400, cost: 1200, units: 45, months: 6 },
+        { id: uid(), name: 'Slim Fit Denim Jeans (32)', mrp: 1800, cost: 700, units: 30, months: 4 },
+        { id: uid(), name: 'Wireless Earbuds Pro', mrp: 3000, cost: 1900, units: 12, months: 5 }
+      ]
+    };
+  }
+  const blankItem = () => ({ id: uid(), name: '', mrp: null, cost: null, units: null, months: null });
+
+  let plan = load(KEY_PLAN) || samplePlan();
+  let camp = load(KEY_CAMP);
+  let cart = {};
+  let promoTab = 'wa';
+  let lastCalc = null;
+  let endedRendered = false;
+
+  const savePlan = () => persist(KEY_PLAN, plan);
+  const saveCamp = () => persist(KEY_CAMP, camp);
+
+  function iconFor(name) {
+    const s = String(name).toLowerCase();
+    const map = [
+      [/jacket|coat|hoodie|sweater|blazer/, '🧥'], [/jean|denim|trouser|pant|chino/, '👖'],
+      [/shirt|tee|t-shirt|top|kurta|polo/, '👕'], [/dress|saree|lehenga|gown/, '👗'],
+      [/shoe|sneaker|footwear|sandal|boot|slipper/, '👟'], [/earbud|headphone|earphone|airpod|headset/, '🎧'],
+      [/phone|mobile/, '📱'], [/watch/, '⌚'], [/bag|purse|backpack|wallet/, '👜'],
+      [/laptop|computer|tablet/, '💻'], [/speaker/, '🔊'], [/charger|cable|power bank/, '🔌'],
+      [/sunglass|glasses/, '🕶️'], [/cap|hat/, '🧢'], [/toy/, '🧸'], [/perfume|fragrance/, '🧴']
+    ];
+    for (const [re, icon] of map) if (re.test(s)) return icon;
+    return '📦';
+  }
+
+  /* ---------- Pricing engine ---------- */
+
+  function isBlank(it) {
+    return !String(it.name || '').trim() && [it.mrp, it.cost, it.units, it.months].every(v => v === null || v === undefined || Number.isNaN(v));
+  }
+
+  function validate(it) {
+    const missing = [];
+    if (!String(it.name || '').trim()) missing.push('item name');
+    if (!(it.mrp > 0)) missing.push('MRP');
+    if (!(it.cost > 0)) missing.push('cost price');
+    if (!(Number.isInteger(it.units) && it.units >= 1)) missing.push('units left (whole number)');
+    if (!(Number.isInteger(it.months) && it.months >= 0)) missing.push('months unsold (whole number)');
+    if (missing.length) return 'Please enter a valid ' + missing.join(', ') + '.';
+    if (it.cost >= it.mrp) return 'Cost price must be less than MRP.';
+    return '';
+  }
+
+  function priceFor(it, s) {
+    const floor = it.cost * (1 + s.minMargin / 100);
+    for (let d = s.startDiscount; d >= 0; d -= 5) {
+      const flash = round10(it.mrp * (1 - d / 100));
+      if (flash >= floor) return { flash, discount: d, guard: d < s.startDiscount, noRoom: false };
+    }
+    return { flash: it.mrp, discount: 0, guard: true, noRoom: true };
+  }
+
+  function makeBundle(rows, s) {
+    if (rows.length < 2) return null;
+    const slow = rows.slice().sort((a, b) => b.months - a.months || b.trapped - a.trapped)[0];
+    const partner = rows.filter(r => r.id !== slow.id).sort((a, b) => b.profit - a.profit)[0];
+    const base = slow.flash + partner.flash;
+    const cost = slow.cost + partner.cost;
+    const floor = cost * (1 + s.minMargin / 100);
+    for (const off of [10, 5]) {
+      const price = round10(base * (1 - off / 100));
+      if (price >= floor) {
+        const mrp = slow.mrp + partner.mrp;
+        return { a: slow, b: partner, price, off, mrp, save: mrp - price, profit: price - cost };
+      }
+    }
+    return null;
+  }
+
+  function compute(p) {
+    const s = p.settings;
+    const rows = [];
+    const errors = {};
+    p.items.forEach(it => {
+      if (isBlank(it)) return;
+      const err = validate(it);
+      if (err) { errors[it.id] = err; return; }
+      const pr = priceFor(it, s);
+      const profit = pr.flash - it.cost;
+      const projUnits = Math.round(it.units * s.sellThrough / 100);
+      rows.push(Object.assign({}, it, pr, {
+        save: it.mrp - pr.flash,
+        profit,
+        margin: profit / pr.flash * 100,
+        trapped: it.cost * it.units,
+        projUnits,
+        projRec: pr.flash * projUnits,
+        urgency: it.months >= 6 ? 'Critical' : it.months >= 3 ? 'High' : 'Watch'
+      }));
+    });
+    const t = rows.reduce((a, r) => {
+      a.trapped += r.trapped; a.projRec += r.projRec; a.units += r.units;
+      a.mrpVal += r.mrp * r.units; a.flashVal += r.flash * r.units;
+      return a;
+    }, { trapped: 0, projRec: 0, units: 0, mrpVal: 0, flashVal: 0 });
+    t.recoveryPct = t.trapped ? t.projRec / t.trapped * 100 : 0;
+    t.avgDiscount = t.mrpVal ? (1 - t.flashVal / t.mrpVal) * 100 : 0;
+    return { rows, errors, totals: t, bundle: makeBundle(rows, s) };
+  }
+
+  /* ---------- Promo messages ---------- */
+
+  const storeLink = () => location.href.split('#')[0] + '#/store';
+
+  function buildMessages(c) {
+    const { rows, bundle } = c;
+    if (!rows.length) {
+      const empty = 'Add at least one valid item above to generate your promo messages.';
+      return { wa: empty, ig: empty, sms: empty };
+    }
+    const shop = plan.shop.name.trim() || 'our store';
+    const area = plan.shop.area.trim();
+    const hrs = plan.settings.hours;
+    const top = rows.slice().sort((a, b) => b.discount - a.discount)[0];
+    const lines = rows.map(r => `• ${r.name} — ~${inr(r.mrp)}~ *${inr(r.flash)}* (${r.discount}% OFF) · only ${r.units} left`).join('\n');
+    const combo = bundle ? `\n\n🎁 *Combo deal:* ${bundle.a.name} + ${bundle.b.name} for just *${inr(bundle.price)}* (save ${inr(bundle.save)})` : '';
+
+    const wa = `🔥 *${hrs}-HOUR CLEARANCE at ${shop}* 🔥${area ? `\n📍 ${area}` : ''}\n\n${lines}${combo}\n\n⏰ Ends in ${hrs} hours — first come, first served.\n🛒 Order here: ${storeLink()}\nOr reply *YES* to reserve yours!`;
+
+    const tags = area.split(',').map(t => t.replace(/[^A-Za-z0-9]/g, '')).filter(Boolean).map(t => '#' + t);
+    const ig = `⚡ ${hrs} HOURS ONLY ⚡\n${shop} is clearing the shelves!\n\n${rows.map(r => `${iconFor(r.name)} ${r.name}: ${inr(r.flash)} (was ${inr(r.mrp)})`).join('\n')}${bundle ? `\n🎁 Combo: ${inr(bundle.price)} — save ${inr(bundle.save)}` : ''}\n\nUp to ${top.discount}% off. Limited stock — once it's gone, it's gone.\n🔗 Link in bio to order.\n\n${tags.concat(['#ClearanceSale', '#ShopLocal', '#FlashSale']).join(' ')}`;
+
+    const sms = `${shop}: ${hrs}-hr clearance! ${top.name} now ${inr(top.flash)} (was ${inr(top.mrp)})${rows.length > 1 ? ' + more deals' : ''}. Order: ${storeLink()}`;
+    return { wa, ig, sms };
+  }
+
+  /* ---------- Rescue Tool rendering ---------- */
+
+  function syncForm() {
+    $('#fc-shop-name').value = plan.shop.name || '';
+    $('#fc-shop-area').value = plan.shop.area || '';
+    $('#fc-shop-wa').value = plan.shop.whatsapp || '';
+    Object.keys(plan.settings).forEach(k => {
+      const el = $('#fc-set-' + k);
+      if (el) el.value = String(plan.settings[k]);
+    });
+  }
+
+  function renderItems() {
+    $('#fc-items').innerHTML = plan.items.map((it, i) => `
+      <div class="fc-item" data-id="${esc(it.id)}">
+        <div class="fc-item-grid">
+          <label class="fc-field"><span>Item ${i + 1} name</span><input data-k="name" type="text" maxlength="60" placeholder="e.g. Cotton Kurta (M)" value="${esc(it.name)}"></label>
+          <label class="fc-field"><span>MRP (₹)</span><input data-k="mrp" type="number" min="1" step="1" inputmode="numeric" value="${numStr(it.mrp)}"></label>
+          <label class="fc-field"><span>Cost (₹)</span><input data-k="cost" type="number" min="1" step="1" inputmode="numeric" value="${numStr(it.cost)}"></label>
+          <label class="fc-field"><span>Units left</span><input data-k="units" type="number" min="1" step="1" inputmode="numeric" value="${numStr(it.units)}"></label>
+          <label class="fc-field"><span>Months unsold</span><input data-k="months" type="number" min="0" step="1" inputmode="numeric" value="${numStr(it.months)}"></label>
+          <button type="button" class="fc-icon-btn" data-act="remove" aria-label="Remove item ${i + 1}" title="Remove item">✕</button>
+        </div>
+        <p class="fc-row-err" role="alert"></p>
+      </div>`).join('');
+    $('#fc-add-item').disabled = plan.items.length >= MAX_ITEMS;
+    $('#fc-item-count').textContent = `${plan.items.length} / ${MAX_ITEMS} items`;
+  }
+
+  function setText(sel, text) { const el = $(sel); if (el) el.textContent = text; }
+
+  function renderResults() {
+    const c = lastCalc = compute(plan);
+    const t = c.totals;
+
+    $$('.fc-item').forEach(el => {
+      const err = c.errors[el.dataset.id] || '';
+      el.classList.toggle('has-err', !!err);
+      $('.fc-row-err', el).textContent = err;
+    });
+
+    setText('#fc-k-trapped', inr(t.trapped));
+    setText('#fc-k-trapped-sub', `${t.units} units across ${c.rows.length} item${c.rows.length === 1 ? '' : 's'}`);
+    setText('#fc-k-rec', inr(t.projRec));
+    setText('#fc-k-rec-sub', `Estimate · assumes ${plan.settings.sellThrough}% sell-through`);
+    setText('#fc-k-rate', t.recoveryPct.toFixed(0) + '%');
+    setText('#fc-k-disc', t.avgDiscount.toFixed(0) + '%');
+
+    $('#fc-results').innerHTML = c.rows.length ? c.rows.map(r => `
+      <tr>
+        <td><div class="fc-cell-item"><span class="fc-emoji">${iconFor(r.name)}</span><div><strong>${esc(r.name)}</strong>
+          <div class="fc-cell-sub">${r.units} units · ${r.months} mo unsold <span class="fc-chip fc-chip-${r.urgency.toLowerCase()}">${r.urgency}</span></div></div></div></td>
+        <td class="num"><s class="fc-mrp">${inr(r.mrp)}</s><strong>${inr(r.flash)}</strong>
+          <div class="fc-cell-sub">${r.discount}% off${r.noRoom ? ' <span class="fc-chip fc-chip-warn">⚠ Below target margin</span>' : r.guard ? ' <span class="fc-chip fc-chip-guard">🛡️ Margin Guard</span>' : ''}</div></td>
+        <td class="num">${inr(r.save)}</td>
+        <td class="num">${inr(r.profit)}<div class="fc-cell-sub">${r.margin.toFixed(0)}% margin</div></td>
+        <td class="num fc-neg">${inr(r.trapped)}</td>
+        <td class="num fc-pos"><strong>${inr(r.projRec)}</strong><div class="fc-cell-sub">${r.projUnits} units</div></td>
+      </tr>`).join('') : '<tr><td colspan="6" class="fc-empty-row">Add a valid item above to see your flash pricing plan.</td></tr>';
+
+    $('#fc-results-foot').innerHTML = c.rows.length ? `
+      <tr><td>Total (${t.units} units)</td><td class="num">${t.avgDiscount.toFixed(0)}% avg off</td><td></td><td></td>
+      <td class="num fc-neg">${inr(t.trapped)}</td><td class="num fc-pos">${inr(t.projRec)}</td></tr>` : '';
+
+    const b = c.bundle;
+    $('#fc-bundle').innerHTML = b ? `
+      <div class="fc-bundle">
+        <small>SMART COMBO · ${b.off}% EXTRA OFF</small>
+        <h4>${esc(b.a.name)} + ${esc(b.b.name)}</h4>
+        <div class="fc-bundle-price"><b>${inr(b.price)}</b><s>${inr(b.mrp)}</s></div>
+        <p>Pairs your slowest-moving item with your best-margin item. Customer saves ${inr(b.save)}; you still earn ${inr(b.profit)}.</p>
+      </div>` : '';
+
+    renderPromo(c);
+
+    const hasErrors = Object.keys(c.errors).length > 0;
+    $('#fc-launch').disabled = !c.rows.length || hasErrors;
+    setText('#fc-launch-hint', hasErrors ? 'Fix the highlighted items to launch your store.'
+      : !c.rows.length ? 'Add at least one item to launch your store.'
+      : `Launch a live ${plan.settings.hours}-hour store with ${c.rows.length} deal${c.rows.length === 1 ? '' : 's'}${b ? ' + 1 combo' : ''}.`);
+
+    renderHero(c);
+  }
+
+  function renderPromo(c) {
+    const msgs = buildMessages(c || lastCalc || compute(plan));
+    const text = msgs[promoTab];
+    $('#fc-promo-text').value = text;
+    setText('#fc-promo-count', `${text.length} characters`);
+    $$('.fc-tab').forEach(t => {
+      const on = t.dataset.tab === promoTab;
+      t.classList.toggle('active', on);
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+  }
+
+  function renderHero(c) {
+    c = c || compute(plan);
+    const t = c.totals;
+    $('#fc-hero-card').innerHTML = `
+      <div class="fc-hc-head"><span>🏬 ${esc(plan.shop.name || 'Your shop')}</span><span class="fc-pill fc-pill-live">● Live preview</span></div>
+      <div class="fc-hc-metrics">
+        <div><small>Cash stuck on shelves</small><b class="fc-neg">${inr(t.trapped)}</b></div>
+        <div class="fc-hc-arrow">→</div>
+        <div><small>Projected recovery</small><b class="fc-pos">${inr(t.projRec)}</b></div>
+      </div>
+      <div>${c.rows.slice(0, 3).map(r => `<div class="fc-hc-row"><span>${iconFor(r.name)} ${esc(r.name)}</span><span><s>${inr(r.mrp)}</s><b>${inr(r.flash)}</b></span></div>`).join('') || '<div class="fc-hc-row"><span>Add items in the Rescue Tool</span></div>'}</div>
+      <div class="fc-hc-foot">🛡️ Margin Guard: every price stays at least ${plan.settings.minMargin}% above cost</div>`;
+  }
+
+  /* ---------- Campaign / store ---------- */
+
+  function launch() {
+    const c = compute(plan);
+    if (!c.rows.length || Object.keys(c.errors).length) { toast('Fix your items before launching.', 'err'); return; }
+    if (camp && camp.orders.length && !window.confirm('Launching a new sale replaces the current sale and its orders. Continue?')) return;
+    const now = Date.now();
+    camp = {
+      id: uid(),
+      launchedAt: now,
+      endsAt: now + plan.settings.hours * 3600 * 1000,
+      hours: plan.settings.hours,
+      shop: Object.assign({}, plan.shop),
+      items: c.rows.map(r => ({ id: r.id, name: r.name, mrp: r.mrp, cost: r.cost, flash: r.flash, discount: r.discount, initial: r.units, stock: r.units })),
+      bundle: c.bundle ? { a: c.bundle.a.id, b: c.bundle.b.id, price: c.bundle.price, mrp: c.bundle.mrp, save: c.bundle.save } : null,
+      trapped: c.totals.trapped,
+      orders: []
+    };
+    saveCamp();
+    cart = {};
+    endedRendered = false;
+    toast('Your flash store is live! 🎉');
+    go('store');
+  }
+
+  const isEnded = () => !camp || Date.now() >= camp.endsAt;
+  const itemById = id => camp.items.find(i => i.id === id);
+  const stockOf = id => { const it = itemById(id); return it ? it.stock : 0; };
+
+  function needFromCart() {
+    const need = {};
+    Object.keys(cart).forEach(k => {
+      const q = cart[k];
+      if (!q) return;
+      if (k === 'bundle' && camp.bundle) {
+        need[camp.bundle.a] = (need[camp.bundle.a] || 0) + q;
+        need[camp.bundle.b] = (need[camp.bundle.b] || 0) + q;
+      } else {
+        need[k] = (need[k] || 0) + q;
+      }
+    });
+    return need;
+  }
+
+  function canAdd(key) {
+    if (isEnded()) return false;
+    const need = needFromCart();
+    if (key === 'bundle') {
+      if (!camp.bundle) return false;
+      return (need[camp.bundle.a] || 0) < stockOf(camp.bundle.a) && (need[camp.bundle.b] || 0) < stockOf(camp.bundle.b);
+    }
+    return (need[key] || 0) < stockOf(key);
+  }
+
+  function cartLines() {
+    return Object.keys(cart).filter(k => cart[k] > 0).map(k => {
+      if (k === 'bundle') {
+        const b = camp.bundle;
+        if (!b) return null;
+        return { key: k, name: 'Clearance Combo', sub: `${itemById(b.a).name} + ${itemById(b.b).name}`, qty: cart[k], price: b.price, mrp: b.mrp, icon: '🎁' };
+      }
+      const it = itemById(k);
+      return it ? { key: k, name: it.name, sub: `${it.discount}% off`, qty: cart[k], price: it.flash, mrp: it.mrp, icon: iconFor(it.name) } : null;
+    }).filter(Boolean);
+  }
+
+  function cdParts(end) {
+    const ms = Math.max(0, end - Date.now());
+    const s = Math.floor(ms / 1000);
+    return { h: Math.floor(s / 3600), m: Math.floor((s % 3600) / 60), s: s % 60 };
+  }
+  function cdHTML(end) {
+    const p = cdParts(end);
+    return `<span><b>${pad(p.h)}</b><small>hrs</small></span><i>:</i><span><b>${pad(p.m)}</b><small>min</small></span><i>:</i><span><b>${pad(p.s)}</b><small>sec</small></span>`;
+  }
+  function cdText(end) { const p = cdParts(end); return `${pad(p.h)}:${pad(p.m)}:${pad(p.s)}`; }
+
+  function emptyState(icon, title, text, href, cta) {
+    return `<div class="fc-empty"><span>${icon}</span><h2>${title}</h2><p>${text}</p><a class="fc-btn fc-btn-primary fc-btn-lg" href="${href}">${cta}</a></div>`;
+  }
+
+  function productCard(p, i, ended) {
+    const sold = p.initial - p.stock;
+    const pct = p.initial ? Math.round(sold / p.initial * 100) : 0;
+    const out = p.stock <= 0;
+    const label = out ? 'Sold out' : p.stock <= 10 ? `🔥 Only ${p.stock} left` : `${p.stock} left`;
+    return `
+      <article class="fc-product">
+        <div class="fc-product-img" style="background:${GRADS[i % GRADS.length]}"><span>${iconFor(p.name)}</span><em class="fc-ribbon">-${p.discount}%</em></div>
+        <div class="fc-product-body">
+          <h3>${esc(p.name)}</h3>
+          <div class="fc-price"><strong>${inr(p.flash)}</strong><s>${inr(p.mrp)}</s><em>Save ${inr(p.mrp - p.flash)}</em></div>
+          <div class="fc-stock"><div class="fc-stock-top"><span class="${!out && p.stock <= 10 ? 'fc-stock-hot' : ''}">${label}</span><span>${pct}% claimed</span></div><div class="fc-bar"><i style="width:${pct}%"></i></div></div>
+          <button type="button" class="fc-btn fc-btn-primary fc-btn-block" data-act="add" data-key="${esc(p.id)}" ${ended || out || !canAdd(p.id) ? 'disabled' : ''}>${out ? 'Sold out' : 'Add to cart'}</button>
+        </div>
+      </article>`;
+  }
+
+  function bundleCard(ended) {
+    const b = camp.bundle;
+    if (!b) return '';
+    const a = itemById(b.a), c = itemById(b.b);
+    const left = Math.min(a.stock, c.stock);
+    const out = left <= 0;
+    return `
+      <article class="fc-product">
+        <div class="fc-product-img" style="background:linear-gradient(135deg,#2a1d14,#1a1a26)"><span>${iconFor(a.name)}${iconFor(c.name)}</span><em class="fc-ribbon fc-ribbon-combo">COMBO</em></div>
+        <div class="fc-product-body">
+          <h3>Clearance Combo: ${esc(a.name)} + ${esc(c.name)}</h3>
+          <div class="fc-price"><strong>${inr(b.price)}</strong><s>${inr(b.mrp)}</s><em>Save ${inr(b.save)}</em></div>
+          <div class="fc-stock"><div class="fc-stock-top"><span class="${!out && left <= 10 ? 'fc-stock-hot' : ''}">${out ? 'Sold out' : `${left} combos available`}</span></div></div>
+          <button type="button" class="fc-btn fc-btn-primary fc-btn-block" data-act="add" data-key="bundle" ${ended || out || !canAdd('bundle') ? 'disabled' : ''}>${out ? 'Sold out' : 'Add combo'}</button>
+        </div>
+      </article>`;
+  }
+
+  function renderStore() {
+    const el = $('#fc-store');
+    if (!camp) {
+      el.innerHTML = emptyState('🛒', 'No live sale yet', 'Create a flash sale in the Rescue Tool. It takes under 2 minutes.', '#/tool', 'Open Rescue Tool →');
+      return;
+    }
+    const ended = isEnded();
+    const maxDisc = Math.max.apply(null, camp.items.map(i => i.discount));
+    el.innerHTML = `
+      <div class="fc-store-banner">
+        <div>
+          <span class="fc-pill ${ended ? '' : 'fc-pill-live'}">${ended ? 'SALE ENDED' : `● LIVE ${camp.hours}-HOUR CLEARANCE`}</span>
+          <h2>${esc(camp.shop.name || 'Flash Clearance')}</h2>
+          <p>${camp.shop.area ? `📍 ${esc(camp.shop.area)} · ` : ''}${camp.items.length} deal${camp.items.length === 1 ? '' : 's'} · up to ${maxDisc}% off · pickup or delivery</p>
+        </div>
+        <div class="fc-countdown"><span class="fc-cd-label">${ended ? 'Sale ended' : 'Sale ends in'}</span><div class="fc-cd-digits" data-countdown>${cdHTML(camp.endsAt)}</div></div>
+      </div>
+      ${ended ? '<div class="fc-alert">This sale has ended. Start a new one from the Rescue Tool.</div>' : ''}
+      <div class="fc-store-grid">
+        <div class="fc-products">${camp.items.map((p, i) => productCard(p, i, ended)).join('')}${bundleCard(ended)}</div>
+        <aside class="fc-card fc-cart" id="fc-cart"></aside>
+      </div>`;
+    renderCart();
+  }
+
+  function renderCart() {
+    const el = $('#fc-cart');
+    if (!el) return;
+    const lines = cartLines();
+    const count = lines.reduce((a, l) => a + l.qty, 0);
+    const subtotal = lines.reduce((a, l) => a + l.qty * l.price, 0);
+    const savings = lines.reduce((a, l) => a + l.qty * (l.mrp - l.price), 0);
+    el.innerHTML = `<h3>Your cart <span class="fc-muted fc-small">${count} item${count === 1 ? '' : 's'}</span></h3>` + (lines.length ? `
+      ${lines.map(l => `
+        <div class="fc-cart-line">
+          <span class="fc-emoji">${l.icon}</span>
+          <div><div class="fc-cart-name">${esc(l.name)}</div><div class="fc-cell-sub">${esc(l.sub)}</div>
+            <div class="fc-qty"><button type="button" data-act="dec" data-key="${esc(l.key)}" aria-label="Decrease quantity">−</button><span>${l.qty}</span><button type="button" data-act="inc" data-key="${esc(l.key)}" aria-label="Increase quantity" ${canAdd(l.key) ? '' : 'disabled'}>+</button></div>
+          </div>
+          <strong>${inr(l.qty * l.price)}</strong>
+        </div>`).join('')}
+      <div class="fc-cart-total fc-mt"><span class="fc-muted">You save</span><span class="fc-pos"><b>${inr(savings)}</b></span></div>
+      <div class="fc-cart-total big"><span>Subtotal</span><span>${inr(subtotal)}</span></div>
+      <button type="button" class="fc-btn fc-btn-primary fc-btn-lg fc-btn-block" data-act="checkout" ${isEnded() ? 'disabled' : ''}>Checkout →</button>`
+      : `<div class="fc-cart-empty"><span>🛍️</span>Your cart is empty.<br>Grab a deal before it's gone!</div>`);
+  }
+
+  function addToCart(key) {
+    if (!canAdd(key)) { toast('No more stock available for this deal.', 'err'); return; }
+    cart[key] = (cart[key] || 0) + 1;
+    renderStore();
+  }
+
+  /* ---------- Checkout ---------- */
+
+  function checkoutTotals(form) {
+    const subtotal = cartLines().reduce((a, l) => a + l.qty * l.price, 0);
+    const delivery = form && form.querySelector('[name=fulfil]:checked') && form.querySelector('[name=fulfil]:checked').value === 'delivery';
+    const fee = delivery ? DELIVERY_FEE : 0;
+    return { subtotal, fee, total: subtotal + fee, delivery };
+  }
+
+  function updateCheckoutTotals() {
+    const form = $('#fc-checkout');
+    if (!form) return;
+    const t = checkoutTotals(form);
+    setText('#fc-co-sub', inr(t.subtotal));
+    setText('#fc-co-fee', t.fee ? inr(t.fee) : 'Free');
+    setText('#fc-co-total', inr(t.total));
+    setText('#fc-co-btn', inr(t.total));
+    $('#fc-addr-wrap').hidden = !t.delivery;
+  }
+
+  function openCheckout() {
+    if (!cartLines().length || isEnded()) return;
+    openModal(`
+      <h3>Checkout</h3>
+      <p class="fc-muted">Demo store: please use dummy details only.</p>
+      <form class="fc-form" id="fc-checkout" novalidate>
+        <label class="fc-field"><span>Full name</span><input name="name" type="text" maxlength="60" autocomplete="off" placeholder="e.g. Priya S"></label>
+        <label class="fc-field"><span>Mobile number</span><input name="phone" type="tel" inputmode="numeric" maxlength="10" autocomplete="off" placeholder="10-digit mobile"></label>
+        <div class="fc-field"><span>Delivery</span>
+          <div class="fc-seg">
+            <label><input type="radio" name="fulfil" value="pickup" checked> Store pickup · Free</label>
+            <label><input type="radio" name="fulfil" value="delivery"> Home delivery · ${inr(DELIVERY_FEE)}</label>
+          </div></div>
+        <label class="fc-field" id="fc-addr-wrap" hidden><span>Delivery address</span><textarea name="address" rows="2" maxlength="200" placeholder="House, street, area"></textarea></label>
+        <div class="fc-field"><span>Payment</span>
+          <div class="fc-seg">
+            <label><input type="radio" name="pay" value="UPI on delivery/pickup" checked> UPI on delivery</label>
+            <label><input type="radio" name="pay" value="Cash on delivery/pickup"> Cash</label>
+          </div></div>
+        <div class="fc-summary">
+          <div class="fc-cart-total"><span class="fc-muted">Subtotal</span><span id="fc-co-sub"></span></div>
+          <div class="fc-cart-total"><span class="fc-muted">Delivery</span><span id="fc-co-fee"></span></div>
+          <div class="fc-cart-total big"><span>Total</span><span id="fc-co-total"></span></div>
+        </div>
+        <p class="fc-form-err" role="alert"></p>
+        <button type="submit" class="fc-btn fc-btn-primary fc-btn-lg fc-btn-block">Place order · <span id="fc-co-btn"></span></button>
+      </form>`);
+    updateCheckoutTotals();
+  }
+
+  function placeOrder(form) {
+    const errEl = $('.fc-form-err', form);
+    const fd = new FormData(form);
+    const name = String(fd.get('name') || '').trim();
+    const phone = String(fd.get('phone') || '').replace(/\D/g, '');
+    const fulfil = String(fd.get('fulfil') || 'pickup');
+    const address = String(fd.get('address') || '').trim();
+    const pay = String(fd.get('pay') || '');
+
+    if (name.length < 2) { errEl.textContent = 'Please enter your name.'; return; }
+    if (!/^[6-9]\d{9}$/.test(phone)) { errEl.textContent = 'Please enter a valid 10-digit Indian mobile number.'; return; }
+    if (fulfil === 'delivery' && address.length < 5) { errEl.textContent = 'Please enter a delivery address.'; return; }
+    if (isEnded()) { errEl.textContent = 'Sorry, this sale has ended.'; return; }
+
+    const need = needFromCart();
+    for (const id of Object.keys(need)) {
+      if (need[id] > stockOf(id)) { errEl.textContent = 'Some items just sold out. Please review your cart.'; return; }
+    }
+
+    const lines = cartLines();
+    const t = checkoutTotals(form);
+    let units = 0, cost = 0;
+    Object.keys(need).forEach(id => {
+      const it = itemById(id);
+      it.stock -= need[id];
+      units += need[id];
+      cost += it.cost * need[id];
+    });
+
+    const order = {
+      id: 'FC-' + (1001 + camp.orders.length),
+      at: Date.now(),
+      name, phone, fulfil, address: fulfil === 'delivery' ? address : '', pay,
+      lines: lines.map(l => ({ name: l.name, qty: l.qty, price: l.price })),
+      subtotal: t.subtotal, fee: t.fee, total: t.total, units, profit: t.subtotal - cost,
+      status: 'New'
+    };
+    camp.orders.unshift(order);
+    saveCamp();
+    cart = {};
+
+    const shopWa = String(camp.shop.whatsapp || '').replace(/\D/g, '');
+    const confirmText = `Hi ${camp.shop.name}, I just placed order ${order.id} for ${inr(order.total)} (${order.lines.map(l => `${l.qty}x ${l.name}`).join(', ')}). Please confirm!`;
+    openModal(`
+      <div class="fc-success">
+        <div class="fc-success-icon">✅</div>
+        <h3>Order placed!</h3>
+        <p class="fc-muted">Order <b>${order.id}</b> · ${fulfil === 'delivery' ? 'Home delivery' : 'Store pickup'} · ${esc(pay)}</p>
+        <div class="fc-summary">
+          ${order.lines.map(l => `<div class="fc-cart-total"><span>${l.qty} × ${esc(l.name)}</span><span>${inr(l.qty * l.price)}</span></div>`).join('')}
+          ${order.fee ? `<div class="fc-cart-total"><span class="fc-muted">Delivery</span><span>${inr(order.fee)}</span></div>` : ''}
+          <div class="fc-cart-total big"><span>Total</span><span>${inr(order.total)}</span></div>
+        </div>
+        ${/^[6-9]\d{9}$/.test(shopWa) ? `<a class="fc-btn fc-btn-wa fc-btn-block" target="_blank" rel="noopener noreferrer" href="https://wa.me/91${shopWa}?text=${encodeURIComponent(confirmText)}">Confirm on WhatsApp</a>` : '<p class="fc-muted">The shop will confirm your order on WhatsApp.</p>'}
+        <button type="button" class="fc-btn fc-btn-outline fc-btn-block" data-act="close-modal">Continue shopping</button>
+      </div>`);
+    renderStore();
+  }
+
+  /* ---------- Dashboard ---------- */
+
+  function renderDashboard() {
+    const el = $('#fc-dash');
+    if (!camp) {
+      el.innerHTML = emptyState('📊', 'No sale to track yet', 'Launch a flash sale from the Rescue Tool and your orders will appear here.', '#/tool', 'Open Rescue Tool →');
+      return;
+    }
+    const ended = isEnded();
+    const recovered = camp.orders.reduce((a, o) => a + o.subtotal, 0);
+    const units = camp.orders.reduce((a, o) => a + o.units, 0);
+    const profit = camp.orders.reduce((a, o) => a + o.profit, 0);
+    const totalUnits = camp.items.reduce((a, i) => a + i.initial, 0);
+    const pct = camp.trapped ? Math.min(100, recovered / camp.trapped * 100) : 0;
+
+    el.innerHTML = `
+      <div class="fc-page-head">
+        <div>
+          <h2>Owner dashboard</h2>
+          <p class="fc-muted">${esc(camp.shop.name)} · ${ended ? 'Sale ended' : `Sale ends in <b data-countdown-text>${cdText(camp.endsAt)}</b>`}</p>
+        </div>
+        <div class="fc-head-actions">
+          <a class="fc-btn fc-btn-outline" href="#/store">Open store</a>
+          <button type="button" class="fc-btn fc-btn-outline" data-act="export" ${camp.orders.length ? '' : 'disabled'}>⬇ Export CSV</button>
+          <button type="button" class="fc-btn fc-btn-outline" data-act="reset">Reset demo</button>
+          <a class="fc-btn fc-btn-primary" href="#/tool">New sale</a>
+        </div>
+      </div>
+      <div class="fc-dash-kpis">
+        <div class="fc-kpi fc-kpi-pos"><small>Cash recovered</small><b>${inr(recovered)}</b><span>from ${camp.orders.length} order${camp.orders.length === 1 ? '' : 's'}</span></div>
+        <div class="fc-kpi"><small>Units cleared</small><b>${units} / ${totalUnits}</b><span>dead stock moved off shelves</span></div>
+        <div class="fc-kpi"><small>Profit earned</small><b>${inr(profit)}</b><span>after cost price</span></div>
+        <div class="fc-kpi"><small>Trapped cash recovered</small><b>${pct.toFixed(0)}%</b><span>of ${inr(camp.trapped)} stuck</span><div class="fc-kpi-bar"><i style="width:${pct}%"></i></div></div>
+      </div>
+      <div class="fc-dash-grid">
+        <div class="fc-card">
+          <h3 class="fc-card-title">Stock status</h3>
+          <div class="fc-table-wrap"><table class="fc-table">
+            <thead><tr><th>Item</th><th class="num">Sold</th><th class="num">Left</th></tr></thead>
+            <tbody>${camp.items.map(i => {
+              const sold = i.initial - i.stock;
+              const p = i.initial ? Math.round(sold / i.initial * 100) : 0;
+              return `<tr><td><div class="fc-cell-item"><span class="fc-emoji">${iconFor(i.name)}</span><div style="flex:1"><strong>${esc(i.name)}</strong><div class="fc-bar" style="margin-top:6px"><i style="width:${p}%"></i></div></div></div></td><td class="num">${sold}</td><td class="num">${i.stock}</td></tr>`;
+            }).join('')}</tbody>
+          </table></div>
+        </div>
+        <div class="fc-card">
+          <h3 class="fc-card-title">Orders</h3>
+          ${camp.orders.length ? `<div class="fc-table-wrap"><table class="fc-table">
+            <thead><tr><th>Order</th><th>Customer</th><th>Items</th><th class="num">Total</th><th>Status</th></tr></thead>
+            <tbody>${camp.orders.map(o => `
+              <tr>
+                <td><strong>${o.id}</strong><div class="fc-cell-sub">${new Date(o.at).toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' })}</div></td>
+                <td>${esc(o.name)}<div class="fc-cell-sub">${esc(o.phone)} · ${o.fulfil === 'delivery' ? 'Delivery' : 'Pickup'}</div></td>
+                <td>${o.lines.map(l => `${l.qty}× ${esc(l.name)}`).join('<br>')}</td>
+                <td class="num"><strong>${inr(o.total)}</strong></td>
+                <td><select class="fc-status" data-order="${esc(o.id)}" aria-label="Order status">${['New', 'Confirmed', 'Ready', 'Completed'].map(s => `<option ${s === o.status ? 'selected' : ''}>${s}</option>`).join('')}</select></td>
+              </tr>`).join('')}</tbody>
+          </table></div>` : `<div class="fc-cart-empty"><span>🧾</span>No orders yet. Share your WhatsApp promo to get the first one!</div>`}
+        </div>
+      </div>`;
+  }
+
+  function exportCSV() {
+    if (!camp || !camp.orders.length) return;
+    const safe = v => { const s = String(v == null ? '' : v); return /^[=+\-@]/.test(s) ? "'" + s : s; };
+    const rows = [['Order', 'Time', 'Customer', 'Phone', 'Items', 'Subtotal', 'Delivery fee', 'Total', 'Fulfilment', 'Address', 'Payment', 'Status']];
+    camp.orders.forEach(o => rows.push([o.id, new Date(o.at).toLocaleString('en-IN'), o.name, o.phone, o.lines.map(l => `${l.qty}x ${l.name}`).join('; '), o.subtotal, o.fee, o.total, o.fulfil, o.address, o.pay, o.status]));
+    const csv = rows.map(r => r.map(v => `"${safe(v).replace(/"/g, '""')}"`).join(',')).join('\n');
+    const url = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `flashclear-orders-${camp.id}.csv`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
+  /* ---------- Modal, toast, copy ---------- */
+
+  function openModal(html) {
+    $('#fc-modal-body').innerHTML = html;
+    $('#fc-modal').hidden = false;
+    const first = $('#fc-modal-body input, #fc-modal-body button');
+    if (first) first.focus();
+  }
+  function closeModal() { $('#fc-modal').hidden = true; $('#fc-modal-body').innerHTML = ''; }
+
+  function toast(msg, type) {
+    const el = document.createElement('div');
+    el.className = 'fc-toast' + (type === 'err' ? ' err' : '');
+    el.textContent = msg;
+    $('#fc-toasts').appendChild(el);
+    setTimeout(() => el.remove(), 2800);
+  }
+
+  function copyText(text) {
+    const fallback = () => {
+      const ta = $('#fc-promo-text');
+      ta.focus();
+      ta.select();
+      try { document.execCommand('copy'); toast('Copied to clipboard ✓'); } catch (e) { toast('Select the text and copy it manually.', 'err'); }
+    };
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(() => toast('Copied to clipboard ✓'), fallback);
+    } else {
+      fallback();
+    }
+  }
+
+  /* ---------- Routing ---------- */
+
+  function currentView() {
+    const m = location.hash.match(/^#\/(\w+)/);
+    return m && VIEWS.indexOf(m[1]) !== -1 ? m[1] : 'home';
+  }
+  function go(v) {
+    if (location.hash !== '#/' + v) location.hash = '#/' + v;
+    else route();
+  }
+  function route() {
+    const v = currentView();
+    $$('.fc-view').forEach(el => { el.hidden = el.dataset.view !== v; });
+    $$('.fc-links a').forEach(a => a.classList.toggle('active', a.dataset.view === v));
+    if (v === 'home') renderHero();
+    if (v === 'tool') renderResults();
+    if (v === 'store') renderStore();
+    if (v === 'dashboard') renderDashboard();
+    const top = root.getBoundingClientRect().top + window.scrollY;
+    if (window.scrollY > top) window.scrollTo(0, top);
+  }
+
+  function tick() {
+    if (!camp) return;
+    $$('[data-countdown]').forEach(el => { el.innerHTML = cdHTML(camp.endsAt); });
+    $$('[data-countdown-text]').forEach(el => { el.textContent = cdText(camp.endsAt); });
+    if (isEnded() && !endedRendered) {
+      endedRendered = true;
+      const v = currentView();
+      if (v === 'store') renderStore();
+      if (v === 'dashboard') renderDashboard();
+    }
+  }
+
+  /* ---------- Events ---------- */
+
+  root.addEventListener('input', e => {
+    const t = e.target;
+    if (t.matches('#fc-items [data-k]')) {
+      const it = plan.items.find(i => i.id === t.closest('.fc-item').dataset.id);
+      if (!it) return;
+      it[t.dataset.k] = t.dataset.k === 'name' ? t.value : parseNum(t.value);
+      savePlan();
+      renderResults();
+    } else if (t.matches('[data-shop]')) {
+      plan.shop[t.dataset.shop] = t.dataset.shop === 'whatsapp' ? t.value.replace(/\D/g, '') : t.value;
+      savePlan();
+      renderResults();
+    }
+  });
+
+  root.addEventListener('change', e => {
+    const t = e.target;
+    if (t.matches('[data-set]')) {
+      plan.settings[t.dataset.set] = Number(t.value);
+      savePlan();
+      renderResults();
+    } else if (t.matches('[data-order]') && camp) {
+      const o = camp.orders.find(x => x.id === t.dataset.order);
+      if (o) { o.status = t.value; saveCamp(); toast(`${o.id} marked as ${o.status}`); }
+    } else if (t.matches('#fc-checkout [name=fulfil]')) {
+      updateCheckoutTotals();
+    }
+  });
+
+  root.addEventListener('submit', e => {
+    if (e.target.id === 'fc-checkout') { e.preventDefault(); placeOrder(e.target); }
+  });
+
+  root.addEventListener('click', e => {
+    const t = e.target.closest('[data-act]');
+    if (!t || !root.contains(t) || t.disabled) return;
+    const act = t.dataset.act;
+    const key = t.dataset.key;
+
+    if (act === 'remove') {
+      const id = t.closest('.fc-item').dataset.id;
+      plan.items = plan.items.filter(i => i.id !== id);
+      if (!plan.items.length) plan.items.push(blankItem());
+      savePlan(); renderItems(); renderResults();
+    } else if (act === 'add-item') {
+      if (plan.items.length >= MAX_ITEMS) return;
+      plan.items.push(blankItem());
+      savePlan(); renderItems(); renderResults();
+      const inputs = $$('#fc-items [data-k="name"]');
+      inputs[inputs.length - 1].focus();
+    } else if (act === 'sample') {
+      plan = samplePlan();
+      savePlan(); syncForm(); renderItems(); renderResults();
+      toast('Sample data loaded');
+    } else if (act === 'clear') {
+      plan.items = [blankItem()];
+      savePlan(); renderItems(); renderResults();
+    } else if (act === 'tab') {
+      promoTab = t.dataset.tab; renderPromo();
+    } else if (act === 'copy') {
+      copyText($('#fc-promo-text').value);
+    } else if (act === 'share') {
+      window.open('https://wa.me/?text=' + encodeURIComponent($('#fc-promo-text').value), '_blank', 'noopener');
+    } else if (act === 'launch') {
+      launch();
+    } else if (act === 'add' || act === 'inc') {
+      addToCart(key);
+    } else if (act === 'dec') {
+      cart[key] = Math.max(0, (cart[key] || 0) - 1);
+      if (!cart[key]) delete cart[key];
+      renderStore();
+    } else if (act === 'checkout') {
+      openCheckout();
+    } else if (act === 'close-modal') {
+      closeModal();
+    } else if (act === 'export') {
+      exportCSV();
+    } else if (act === 'reset') {
+      if (!window.confirm('Reset the demo? This clears the current sale, orders and items.')) return;
+      plan = samplePlan(); camp = null; cart = {};
+      drop(KEY_CAMP); savePlan(); syncForm(); renderItems();
+      toast('Demo reset');
+      go('tool');
+    }
+  });
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && !$('#fc-modal').hidden) closeModal();
+  });
+  window.addEventListener('hashchange', route);
+
+  /* ---------- Init ---------- */
+  syncForm();
+  renderItems();
+  renderResults();
+  route();
+  setInterval(tick, 1000);
+})();
+</script>
+<!-- FLASHCLEAR END -->
+</body>
+</html>
